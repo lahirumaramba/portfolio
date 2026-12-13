@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Lahiru Maramba — Hardware, HCI &amp; Software Engineering</title>
+  <meta name="description" content="Personal portfolio of Lahiru Maramba — DIY hardware builds, local-AI companions, smart-glasses prototyping, and HCI research.">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/optics.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">Lahiru Maramba</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#diy">DIY hardware</a>
+        <a href="#work">Earlier work</a>
+        <a href="#publications">Publications</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/lahirumaramba" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="diy">
+      <div>
+        <h1>Human-computer interaction, built in hardware and code.</h1>
+        <p>Latest open-source DIY builds on Raspberry Pi, E-ink, and local LLMs — followed by earlier smart-glasses prototyping and HCI research.</p>
+
+        <div class="spotlight-tabs" role="tablist" aria-label="Latest DIY hardware builds">
+          <button class="spotlight-btn" role="tab" aria-selected="true"
+            data-img="https://i.ytimg.com/vi/NfxFY1LUYDo/maxresdefault.jpg"
+            data-alt="Rocky hardware companion built with Raspberry Pi"
+            data-desc="Dual-device Raspberry Pi Zero 2W companion inspired by Project Hail Mary, pairing local LLMs with polyphonic Eridanian musical chord synthesis."
+            data-video="https://youtu.be/NfxFY1LUYDo"
+            data-repo="https://github.com/lahirumaramba/rocky">
+            <strong>Rocky</strong>
+            <span>Pi Zero 2W · LLM</span>
+          </button>
+          <button class="spotlight-btn" role="tab" aria-selected="false"
+            data-img="https://i.ytimg.com/vi/_-2Q8pRQm-8/maxresdefault.jpg"
+            data-alt="Wall-E interactive E-ink picture frame"
+            data-desc="An interactive E-ink picture frame powered by Python for calm, glare-free ambient artwork and everyday visual notes."
+            data-video="https://youtu.be/_-2Q8pRQm-8"
+            data-repo="https://github.com/lahirumaramba/wall-e">
+            <strong>Wall-E</strong>
+            <span>Python · E-Ink</span>
+          </button>
+          <button class="spotlight-btn" role="tab" aria-selected="false"
+            data-img="https://i.ytimg.com/vi/HIrivC6_nyM/maxresdefault.jpg"
+            data-alt="Pico E-Ink hardware project"
+            data-desc="Low-power microcontroller experiments driving e-paper displays on Raspberry Pi Pico for ultra-efficient desk displays."
+            data-video="https://www.youtube.com/watch?v=HIrivC6_nyM"
+            data-repo="https://github.com/lahirumaramba/pico-eink">
+            <strong>Pico E-Ink</strong>
+            <span>RP2040 · E-Paper</span>
+          </button>
+          <button class="spotlight-btn" role="tab" aria-selected="false"
+            data-img="https://i.ytimg.com/vi/MZLYxt64Hm0/maxresdefault.jpg"
+            data-alt="Unicorn HAT Mini Lab LED matrix prototype"
+            data-desc="Compact RGB LED matrix prototypes and visual feedback sketches exploring glanceable desktop hardware interfaces."
+            data-video="https://www.youtube.com/watch?v=MZLYxt64Hm0"
+            data-repo="https://github.com/lahirumaramba/unicornhatmini-lab">
+            <strong>Unicorn HAT Mini Lab</strong>
+            <span>Python · LED Matrix</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="stage" aria-live="polite">
+        <div class="stage-media">
+          <img id="stage-img" src="https://i.ytimg.com/vi/NfxFY1LUYDo/maxresdefault.jpg" alt="Rocky hardware companion built with Raspberry Pi">
+        </div>
+        <div class="stage-caption">
+          <p id="stage-desc">Dual-device Raspberry Pi Zero 2W companion inspired by Project Hail Mary, pairing local LLMs with polyphonic Eridanian musical chord synthesis.</p>
+          <div class="stage-links">
+            <a id="stage-video" href="https://youtu.be/NfxFY1LUYDo" target="_blank" rel="noopener">Watch demo</a>
+            <a id="stage-repo" class="muted-link" href="https://github.com/lahirumaramba/rocky" target="_blank" rel="noopener">View repository</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="section-head">
+        <h2 class="section-title">Earlier work &amp; case studies</h2>
+        <span class="section-sub">North Inc. &amp; Queen's Human Media Lab, 2016–2019</span>
+      </div>
+      <div class="bento">
+        <a class="card span-7" href="projects/focals-retail-demo.html">
+          <figure><img src="assets/images/frd/cover.jpg" alt="Focals smart glasses retail demo"></figure>
+          <div class="card-body">
+            <span class="card-kicker">North Inc. · Smart Glasses</span>
+            <h3>Focals Smart-Glasses Retail Demo</h3>
+            <p>Live heads-up display mirroring and guided product scenarios built in C++, Qt, and Android for North retail specialists.</p>
+            <span class="card-cta">Read case study</span>
+          </div>
+        </a>
+
+        <a class="card span-5" href="projects/ontrack.html">
+          <figure><img src="assets/images/ot/card.jpg" alt="OnTrack mobile application design"></figure>
+          <div class="card-body">
+            <span class="card-kicker">Mobile UX &amp; IxD</span>
+            <h3>OnTrack</h3>
+            <p>A calm, urgency-aware mobile app helping expats plan ahead for family birthdays and anniversaries across distances.</p>
+            <span class="card-cta">Read case study</span>
+          </div>
+        </a>
+
+        <a class="card span-6" href="projects/prototyping-smart-glasses.html">
+          <figure><img src="assets/images/frd/north_pty_cover.jpg" alt="Prototyping features for Focals smart glasses"></figure>
+          <div class="card-body">
+            <span class="card-kicker">North Inc. · Software Prototyping</span>
+            <h3>Prototyping the Future of Smart Glasses</h3>
+            <p>Early concepts and shipped features for Focals including Amazon Alexa integration, speech-to-text messaging, and screenshot sharing.</p>
+            <span class="card-cta">Read case study</span>
+          </div>
+        </a>
+
+        <a class="card span-6" href="projects/magicwand.html">
+          <figure><img src="assets/images/mw/magic_wand_a.jpg" alt="MagicWand handheld cylindrical interface"></figure>
+          <div class="card-body">
+            <span class="card-kicker">Queen's Human Media Lab · CHI '16</span>
+            <h3>MagicWand</h3>
+            <p>Comparing gestural affordances between cylindrical and flat display form factors using custom flexible-OLED prototypes.</p>
+            <span class="card-cta">Read case study</span>
+          </div>
+        </a>
+
+        <a class="card span-12" href="projects/cadence.html">
+          <figure><img src="assets/images/cd/cadence_hero.png" alt="Cadence embodied rhythm game"></figure>
+          <div class="card-body">
+            <span class="card-kicker">Interaction Design · Hardware</span>
+            <h3>Cadence</h3>
+            <p>Turning the instinct to tap along to music into a two-player embodied controller using piezo sensors, Unity, and Arduino.</p>
+            <span class="card-cta">Read case study</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="publications">
+      <div class="section-head">
+        <h2 class="section-title">Publications</h2>
+        <span class="section-sub">Peer-reviewed papers &amp; theses</span>
+      </div>
+      <div class="pubs">
+        <div class="pub-item">
+          <time>2018</time>
+          <div>
+            <strong>MagicScroll: A Rollable Display Device with Flexible Screen Real Estate and Gestural Input</strong>
+            <small>Gomes, A., et al. Proceedings of the 20th International Conference on Human-Computer Interaction with Mobile Devices and Services (MobileHCI '18). ACM.</small>
+          </div>
+        </div>
+        <div class="pub-item">
+          <time>2017</time>
+          <div>
+            <strong>MagicWand: A Comparison of Gestural Affordances Between Cylindrical and Flat Display Form Factors</strong>
+            <small>L. Priyadarshana. MSc Thesis, Queen's University, Kingston, Ontario, Canada.</small>
+          </div>
+        </div>
+        <div class="pub-item">
+          <time>2016</time>
+          <div>
+            <strong>MagicWand: Exploring Physical Affordances with a Handheld Cylindrical Display Object</strong>
+            <small>Lahiru Maramba, Victoria Porter, Juan Pablo Carrascal, Aaron Visser, Roel Vertegaal. CHI EA '16, ACM, 3762–3765.</small>
+          </div>
+        </div>
+        <div class="pub-item">
+          <time>2016</time>
+          <div>
+            <strong>WhammyPhone: Exploring Tangible Audio Manipulation Using Bend Input on a Flexible Smartphone</strong>
+            <small>Antonio Gomes, Lahiru Priyadarshana, Juan Pablo Carrascal, Roel Vertegaal. UIST '16 Adjunct, ACM, 159–161.</small>
+          </div>
+        </div>
+        <div class="pub-item">
+          <time>2011</time>
+          <div>
+            <strong>InteractiveDisplay: A Computer-Vision-Based Solution to Retrofit Existing Flat Displays Into Interactive Surfaces</strong>
+            <small>Lahiru L. Priyadarshana, Kulari De Silva Lokuge. IEEE Symposium on Computers &amp; Informatics (ISCI 2011), Kuala Lumpur.</small>
+          </div>
+        </div>
+        <div class="pub-item">
+          <time>2009</time>
+          <div>
+            <strong>iDisplay: A Computer-Vision Based Solution to Retrofit Existing Flat Displays into Interactive Surfaces</strong>
+            <small>L. Priyadarshana. BSc Thesis, Informatics Institute of Technology, Sri Lanka.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-head">
+        <h2 class="section-title">About</h2>
+        <span class="section-sub">Background &amp; interests</span>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>I am an engineer and designer interested in human-computer interaction, organic user interfaces, hardware prototyping, and developer platforms. I completed my Master's in Human-Computer Interaction at Queen's University, Canada.</p>
+          <p>I co-founded Kreyonic (Communitech HYPERDRIVE Cohort 3), prototyped wearable experiences for Focals smart glasses at North Inc., contributed across Firebase SDKs, and spend my spare time building tactile Raspberry Pi and E-ink hardware projects.</p>
+        </div>
+        <div class="skill-pills" aria-label="Skills and focus areas">
+          <span>HCI &amp; Interaction Design</span>
+          <span>Hardware Prototyping</span>
+          <span>Raspberry Pi &amp; RP2040</span>
+          <span>Local LLMs &amp; Audio</span>
+          <span>C++ &amp; Qt</span>
+          <span>Swift &amp; Kotlin</span>
+          <span>Python</span>
+          <span>Unity &amp; OpenCV</span>
+          <span>Firebase SDKs</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-row">
+      <span>Lahiru Maramba · lahirumaramba.com</span>
+      <div class="footer-links">
+        <a href="https://github.com/lahirumaramba" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/lahirumaramba" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll('.spotlight-btn');
+    const stageImg = document.getElementById('stage-img');
+    const stageDesc = document.getElementById('stage-desc');
+    const stageVideo = document.getElementById('stage-video');
+    const stageRepo = document.getElementById('stage-repo');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.setAttribute('aria-selected', 'false'));
+        btn.setAttribute('aria-selected', 'true');
+        stageImg.src = btn.dataset.img;
+        stageImg.alt = btn.dataset.alt;
+        stageDesc.textContent = btn.dataset.desc;
+        stageVideo.href = btn.dataset.video;
+        stageRepo.href = btn.dataset.repo;
+      });
+    });
+  </script>
+</body>
+</html>

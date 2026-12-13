@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Cadence — Lahiru Maramba</title>
+  <meta name="description" content="Your body is the controller! Cadence is a rhythm game in which players tap along to the beats of a song on their thighs and high-five their teammate.">
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/optics.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="../index.html">Lahiru Maramba</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html#diy">DIY hardware</a>
+        <a href="../index.html#work">Earlier work</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="https://github.com/lahirumaramba" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
+  </div>
+
+  <main class="article-wrap">
+    <a class="back-link" href="../index.html#work">Back to all work</a>
+
+    <header class="case-header">
+      <p class="case-kicker">Case Study · Queen's University · Game Design</p>
+      <h1>Cadence</h1>
+      <p class="case-lead">Your body is the controller! Cadence is a rhythm game in which players tap along to the beats of a song on their thighs, and where certain beats are captured by high-fiving their teammate.</p>
+      <dl class="spec-grid">
+        <div><dt>Timeline</dt><dd>Fall 2016</dd></div>
+        <div><dt>Course</dt><dd>Game Design @ Queen's University</dd></div>
+        <div><dt>Type</dt><dd>Interaction Design, UI/UX, Prototyping</dd></div>
+        <div><dt>Technologies</dt><dd>C#, C++, Unity, Arduino</dd></div>
+      </dl>
+    </header>
+
+    <div class="case-hero-media">
+      <img src="../assets/images/cd/cadence_hero.png" alt="Cadence embodied rhythm game">
+    </div>
+
+    <article class="prose">
+      <h2>Motivation</h2>
+      <h3>It's All About The Rhythm</h3>
+      <p>Rhythm games require users to complete actions that correspond to the rhythm of the song being played. Sometimes I find myself tapping on my thighs to the beat when I listen to music. I pitched this interaction idea to the team and we decided to design a game around it.</p>
+
+      <blockquote>"When I listen to music sometimes I start tapping along to the beat. Maybe we should make a game out of it!"</blockquote>
+
+      <p>Popular rhythm games like Rock Band require external instrument peripherals or physical foot-stepping like Dance Dance Revolution. However, they do not take advantage of one of the most intuitive actions when listening to music: <strong>tapping along to the beat</strong> — nor do they facilitate physical cooperation between players.</p>
+
+      <h3>My Role</h3>
+      <p>I was part of the Pitch Team and responsible for experience strategy and gameplay design. I contributed to the game interface and interaction design, and led the hardware design tasks, producing wearable sensors that were robust and comfortable to wear.</p>
+
+      <h2>The Challenge</h2>
+      <p>During ideation we faced three technological problems:</p>
+      <ol>
+        <li>Enabling players to use their bodies to communicate with the game.</li>
+        <li>Enabling players' physical interactions to be communicated to the game to capture cooperative play.</li>
+        <li>Analyzing the audio of songs to automatically generate notes for gameplay.</li>
+      </ol>
+
+      <h2>Our Solution</h2>
+      <p>To solve the first two problems we created a distributed system of microcontrollers and sensors to detect input from users' bodies (both knee tapping and high-fiving) and transfer that input to the Unity game engine. The third problem was solved with a beat detection algorithm imitating human beat perception.</p>
+      <p>Players attach two wired color-coded piezo sensors on each leg using straps, and wear a wristband connected to the control box — turning their body into the controller.</p>
+
+      <h2>The Design Process</h2>
+      <blockquote>We used the feedback from our play-testers constantly throughout the project to guide design decisions, priorities, and create empathy amongst the users and our team.</blockquote>
+
+      <p>First, we created mock sensors with paper and cardboard and asked users to wear them while testing our initial single-player interface, observing interactions qualitatively.</p>
+
+      <figure>
+        <img src="../assets/images/cd/cadence_02.jpg" alt="Early paper and cardboard sensor play-testing">
+      </figure>
+
+      <figure>
+        <img src="../assets/images/cd/cadence_03.jpg" alt="Hardware sensor prototyping and play-testing">
+      </figure>
+
+      <h2>The Evolution Of The Game Interface</h2>
+      <p>We created a two-player layout resembling two single-player schemes stacked vertically. Play-testers liked the layout, but found the initial cooperative notes unintuitive — a yellow note moving across the middle of the screen made the screen appear crowded and fell outside vertical peripheral vision.</p>
+
+      <blockquote>Collaborative Notes were just outside the player's vertical peripheral vision, causing users to often not notice them.</blockquote>
+
+      <figure>
+        <img src="../assets/images/cd/cadence_04.png" alt="Initial two-player interface with central collaborative note">
+        <figcaption>The initial two-player user interface looked like two single-player schemes stacked on top of each other (player 1 on top, player 2 on the bottom).</figcaption>
+      </figure>
+
+      <p>We pivoted to a different approach: when a note is to be played cooperatively, four hollow notes are generated from each player's lanes.</p>
+
+      <figure>
+        <img src="../assets/images/cd/cadence_05.png" alt="Updated interface with four hollow collaborative notes">
+        <figcaption>Iteration to the user interface with four hollow notes for collaborative play.</figcaption>
+      </figure>
+
+      <p>This approach was received very positively by users: when asked if the new interface was confusing, all six play-testers said no.</p>
+
+      <figure>
+        <img src="../assets/images/cd/cadence_06_final_ui.png" alt="Final Cadence UI showing maximum combo multiplier">
+        <figcaption>Final user interface with visual feedback representing the maximum combo multiplier.</figcaption>
+      </figure>
+
+      <blockquote>"People who are really serious about software should make their own hardware." — Alan Kay</blockquote>
+
+      <h2>Reflection &amp; Takeaways</h2>
+      <p>Designing novel gameplay and building a hardware interface to show its potential was a rewarding challenge. By coordinating across software, hardware, and game design, Cadence encouraged physical interactions in collaborative gameplay between players.</p>
+
+      <h2>Video</h2>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/3L74POQHuPo" title="Cadence rhythm game video" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </article>
+
+    <nav class="case-pager" aria-label="More case studies">
+      <a class="pager-link" href="magicwand.html">
+        <span>Previous</span>
+        <strong>MagicWand</strong>
+      </a>
+      <a class="pager-link" href="focals-retail-demo.html">
+        <span>Next</span>
+        <strong>Focals Retail Demo</strong>
+      </a>
+    </nav>
+  </main>
+
+  <div class="wrap">
+    <footer class="footer-row">
+      <span>Lahiru Maramba · lahirumaramba.com</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="https://github.com/lahirumaramba" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

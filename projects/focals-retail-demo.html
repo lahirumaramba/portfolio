@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Focals Smart-Glasses Retail Demo — Lahiru Maramba</title>
+  <meta name="description" content="A demo experience on Focals smart-glasses to showcase features of the product to potential customers.">
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/optics.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="../index.html">Lahiru Maramba</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html#diy">DIY hardware</a>
+        <a href="../index.html#work">Earlier work</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="https://github.com/lahirumaramba" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
+  </div>
+
+  <main class="article-wrap">
+    <a class="back-link" href="../index.html#work">Back to all work</a>
+
+    <header class="case-header">
+      <p class="case-kicker">Case Study · North Inc.</p>
+      <h1>Focals Smart-Glasses Retail Demo</h1>
+      <p class="case-lead">A demo experience on Focals smart-glasses to showcase features of the product to potential customers.</p>
+      <dl class="spec-grid">
+        <div><dt>Timeline</dt><dd>Summer 2018</dd></div>
+        <div><dt>Organization</dt><dd>North Inc.</dd></div>
+        <div><dt>Team</dt><dd>Software Prototyping</dd></div>
+        <div><dt>Type</dt><dd>Interaction Design, UI/UX, Mobile Engineering</dd></div>
+        <div><dt>Technologies</dt><dd>C++, Qt, Java, Kotlin, Android, Sketch</dd></div>
+      </dl>
+    </header>
+
+    <div class="case-hero-media">
+      <img src="../assets/images/frd/cover.jpg" alt="Focals smart glasses retail demo experience">
+    </div>
+
+    <div class="notice">
+      Due to the confidentiality of this work, some sections are omitted and focused solely on the design and implementation process.
+    </div>
+
+    <article class="prose">
+      <h2>Motivation</h2>
+      <h3>To Give a Killer Product Demo</h3>
+      <p>Focals are custom-built smart glasses with a display only the wearer can see. The Retail Team members often find it challenging when running product demos as they are unable to see what is visible to the user. If the user asks a question during a demo or has trouble interacting with the device, without knowing exactly what is visible to the user, it is difficult to provide a solution. Taking the user through scenarios is imperative to demonstrate different product features.</p>
+
+      <h3>My Role</h3>
+      <p>I led the design and implementation of the initial version of the demo feature. I was also responsible for handling the transition of the project to the Production Engineering team once the feature was complete.</p>
+
+      <h2>User Centered Design Process</h2>
+      <h3>Figuring out the must haves</h3>
+      <p>We started our design process by talking to users and direct stakeholders of the project. In this case our <strong>users</strong> were Retail Team members and facilitators of product demonstrations. These discussions helped us uncover the core needs of our users. We then prioritized the requirements and identified the must have features to conduct a successful demo session.</p>
+
+      <blockquote>Generative user research helped us uncover the core needs of demo facilitators and prioritize requirements.</blockquote>
+
+      <h2>Our Goal</h2>
+      <ul>
+        <li>Provide a system to demonstrate different features of Focals by triggering custom messages, calendar events, and notifications.</li>
+        <li>Provide demonstrators with the ability to easily start product demonstrations, stop an active session and move on to a new demo when necessary.</li>
+        <li>Provide a solution that mirrors what the user sees on their glasses.</li>
+      </ul>
+
+      <figure>
+        <img src="../assets/images/frd/user_flow_00.jpg" alt="Early retail demo planning and flow notes">
+      </figure>
+
+      <h2>The User Flow</h2>
+      <p>After defining the problem and identifying key features, I started designing the user flow. The user flow helped us clearly identify the different screens that the user would find and the steps that the user would take, which was then later converted into development tasks.</p>
+
+      <figure>
+        <img src="../assets/images/frd/user_flow_01.jpg" alt="Whiteboard user flow sketches with sticky notes">
+      </figure>
+
+      <figure>
+        <img src="../assets/images/frd/user_flow_02.png" alt="Final user flow diagram created in Sketch">
+        <figcaption>The initial user flow design created on a whiteboard with sticky notes was then converted into a final design in Sketch.</figcaption>
+      </figure>
+
+      <h2>Implementation</h2>
+      <h3>Mirror Mirror On The Phone</h3>
+      <p>The solution was implemented using Kotlin and Java on Android and integrated to the Focals Companion App. This feature was only available to Retail Team members to support their product demonstration sessions.</p>
+      <p>A Screen Cast solution was provided to mirror the display of the glasses on the facilitator's mobile phone. A user interface was provided to trigger custom messages and notifications to assist the demo session.</p>
+
+      <blockquote>A Screen Cast solution was provided to mirror the display of the glasses on the facilitator's mobile phone.</blockquote>
+
+      <figure>
+        <img src="../assets/images/frd/screens.png" alt="Focals retail demo mobile companion screens">
+      </figure>
+
+      <h2>Reflection &amp; Takeaways</h2>
+      <p>Product demo <strong>facilitators</strong> were the <strong>users</strong> of this project. This feature allowed the facilitator to follow the actions of the person who was participating in the demo by seeing exactly what was supposed to be projected on the glasses. This helped the facilitator to effectively present different product features and to conduct multiple demos per day. Using this feature provided great first impressions to potential users, investors, and influencers.</p>
+      <p>Throughout this project, I worked closely with all stakeholders to ensure that a feature complete minimum viable product was delivered on schedule. Working with a multidisciplinary team encouraged me to find opportunities to empathize with my team members and develop skills to identify different thought processes to address any potential confusions. I also developed my skills on leadership and project management.</p>
+
+      <blockquote>Weekly reviews with stakeholders ensured that we were "building the right thing".</blockquote>
+
+      <p>Since no primary QA resources were allocated to this project, the team tested each other's development work. This process encouraged the development team to test as they code, which was highly effective and resulted in high quality deliverables with little to no issues.</p>
+      <p>It was imperative to keep the original behavior and interactions of the product intact. Building a product demonstration feature on top of the existing platform was challenging and this was overcome by continued collaboration with Production Teams.</p>
+      <p>Prioritizing requirements and identifying the must-have-features paved the way for timely delivery of the project. We also had weekly reviews with stakeholders to ensure that we were "building the right thing".</p>
+      <p>From lessons learned, I would conduct follow-up interviews with demo facilitators to learn their experiences after using the feature for sometime. I believe having opportunities in a real-world situation attending demo sessions with potential users, will provide a better understanding of user needs during the early stages of the design process.</p>
+    </article>
+
+    <nav class="case-pager" aria-label="More case studies">
+      <a class="pager-link" href="cadence.html">
+        <span>Previous</span>
+        <strong>Cadence</strong>
+      </a>
+      <a class="pager-link" href="ontrack.html">
+        <span>Next</span>
+        <strong>OnTrack</strong>
+      </a>
+    </nav>
+  </main>
+
+  <div class="wrap">
+    <footer class="footer-row">
+      <span>Lahiru Maramba · lahirumaramba.com</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="https://github.com/lahirumaramba" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

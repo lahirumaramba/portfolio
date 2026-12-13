@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>OnTrack — Lahiru Maramba</title>
+  <meta name="description" content="A mobile application design that helps you keep track of important annual events such as anniversaries and birthdays.">
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/optics.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="../index.html">Lahiru Maramba</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html#diy">DIY hardware</a>
+        <a href="../index.html#work">Earlier work</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="https://github.com/lahirumaramba" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
+  </div>
+
+  <main class="article-wrap">
+    <a class="back-link" href="../index.html#work">Back to all work</a>
+
+    <header class="case-header">
+      <p class="case-kicker">Case Study · Mobile UX &amp; IxD</p>
+      <h1>OnTrack</h1>
+      <p class="case-lead">A mobile application design that helps you keep track of important annual events such as anniversaries and birthdays.</p>
+      <dl class="spec-grid">
+        <div><dt>Timeline</dt><dd>Winter 2018</dd></div>
+        <div><dt>Type</dt><dd>Interaction Design, UI/UX</dd></div>
+        <div><dt>Tools</dt><dd>Sketch, Principle</dd></div>
+      </dl>
+    </header>
+
+    <div class="case-hero-media">
+      <img src="../assets/images/ot/cover.jpg" alt="OnTrack mobile application design">
+    </div>
+
+    <article class="prose">
+      <h2>Motivation</h2>
+      <h3>It All Started With Just Birthdays</h3>
+      <p>As an expat with half of my family and friends on the other side of the world, keeping track of all the special upcoming birthdays has always been very important to me. Given the distance, I need to act well in advance for an event if I want to send a gift or a greeting card on time. Using a calendar for this purpose did not provide the necessary sense of urgency, so I decided to design a mobile app to keep track of birthdays.</p>
+
+      <h2>The Design Process</h2>
+      <h3>Generative User Research</h3>
+      <p>I started my design process by talking to potential users of the app. My initial goal was to understand how people keep track of their important birthdays, guided by three research questions:</p>
+      <ol>
+        <li>How do people keep track of birthdays, and what tools do they use?</li>
+        <li>What are the user goals with the above tools?</li>
+        <li>What are the main pain points?</li>
+      </ol>
+
+      <h2>Keeping Track Of Important Annual Events</h2>
+      <p>After talking to potential users I learned that they all needed to <strong>keep track of important annual days, not just birthdays.</strong> As a result, I expanded the focus of the project from tracking birthdays to tracking annual events.</p>
+
+      <blockquote>The dates users were keen to keep track of had one thing in common. They happened annually.</blockquote>
+
+      <p>During the generative research phase, I also discovered:</p>
+      <ul>
+        <li>Most users remember the dates of key events (birthdays of immediate family) or have a general sense of the part of the year that they occur (e.g., first week of March).</li>
+        <li>Users prefer a glanceable overview of upcoming events to reassure themselves of specific dates and preparation time.</li>
+        <li>Calendars do not provide a proper overview of upcoming annual events.</li>
+        <li>Calendars lack the sense of urgency to act on time for an upcoming event.</li>
+      </ul>
+
+      <figure>
+        <img src="../assets/images/ot/user_personas.jpg" alt="User personas from generative research">
+      </figure>
+
+      <h2>Interaction Design Process</h2>
+      <h3>Shneiderman's Mantra</h3>
+      <p>I started the interaction design process keeping three principles in mind: a clear glanceable overview, a sense of urgency, and a summary of the next upcoming event.</p>
+
+      <blockquote>Overview First, Zoom and Filter, then Details-on-Demand</blockquote>
+
+      <figure>
+        <img src="../assets/images/ot/sketches_01.jpg" alt="Initial OnTrack interaction sketches">
+        <figcaption>I began by sketching designs that kept Shneiderman's Mantra as the basis.</figcaption>
+      </figure>
+
+      <h2>Circular vs Linear</h2>
+      <h3>Iteration 01 — Circular Overview</h3>
+      <p>In the first design iteration I used a Circle Chart to provide an overview of upcoming events. Each slice of the circle represented a month of the year and the area was determined by the number of events in a given month.</p>
+
+      <figure>
+        <img src="../assets/images/ot/ot_iteration_01.gif" alt="Animated circular overview prototype">
+        <figcaption>Each slice of the circle represents a month and the area of a slice represents the number of events in that month.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="../assets/images/ot/circle_chart_view.png" alt="Circle chart view UI mockup">
+      </figure>
+
+      <p>Feedback from users showed that using a circle chart provided a glanceable summary of the events, but did not provide a clear sense of a timeline. Based on that feedback I revisited the design with a timeline-based concept in mind.</p>
+
+      <h2>Towards A Glanceable Overview</h2>
+      <h3>Iteration 02 — Linear Overview</h3>
+      <p>I used a linear graph in the second iteration to provide an overview of future events. Each section represented a month and the width of a section corresponded to the number of events in that month.</p>
+
+      <figure>
+        <img src="../assets/images/ot/linear_sketches.png" alt="Linear timeline overview sketches">
+      </figure>
+
+      <figure>
+        <img src="../assets/images/ot/timeline_view.png" alt="Linear timeline view UI screens">
+      </figure>
+
+      <blockquote>... count down timer provided a sense of urgency ...</blockquote>
+
+      <p>I designed the intro screen to provide a summary of the next upcoming event. User feedback on early designs showed that a sense of urgency was created by using a countdown timer to show the number of days before the next event.</p>
+
+      <figure>
+        <img src="../assets/images/ot/app_isometric.jpg" alt="Isometric showcase of OnTrack app screens">
+      </figure>
+
+      <figure>
+        <img src="../assets/images/ot/ot_iteration_02.gif" alt="Animated linear timeline prototype">
+      </figure>
+
+      <h2>Reflection &amp; Takeaways</h2>
+      <p>The motivation behind this project came from a personal frustration I faced when keeping track of important birthdays of my extended family. During the design process, it was exciting to discover that most users shared the same problem and it was not limited to birthdays.</p>
+      <p>Early user feedback immensely helped with designing the interaction model and a glanceable view of future events. Providing a countdown until the next event created a sense of urgency for most users — in future iterations I would test with more participants to evaluate the emotional effect of having a countdown.</p>
+
+      <p class="credits">Screens were designed in Sketch and animated in Principle. Party icons by srip from FlatIcon.</p>
+    </article>
+
+    <nav class="case-pager" aria-label="More case studies">
+      <a class="pager-link" href="focals-retail-demo.html">
+        <span>Previous</span>
+        <strong>Focals Retail Demo</strong>
+      </a>
+      <a class="pager-link" href="prototyping-smart-glasses.html">
+        <span>Next</span>
+        <strong>Prototyping Smart Glasses</strong>
+      </a>
+    </nav>
+  </main>
+
+  <div class="wrap">
+    <footer class="footer-row">
+      <span>Lahiru Maramba · lahirumaramba.com</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="https://github.com/lahirumaramba" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Prototyping The Future of Smart Glasses — Lahiru Maramba</title>
+  <meta name="description" content="Prototypes and early features built for Focals Smart Glasses at North Inc. Including Amazon Alexa integration, Speech to Text, and Screenshot Share.">
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/optics.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="../index.html">Lahiru Maramba</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html#diy">DIY hardware</a>
+        <a href="../index.html#work">Earlier work</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="https://github.com/lahirumaramba" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
+  </div>
+
+  <main class="article-wrap">
+    <a class="back-link" href="../index.html#work">Back to all work</a>
+
+    <header class="case-header">
+      <p class="case-kicker">Project · North Inc.</p>
+      <h1>Prototyping The Future of Smart Glasses</h1>
+      <p class="case-lead">Prototypes and early features built for Focals Smart Glasses at North Inc., including Amazon Alexa integration, Speech to Text, and Screenshot Share.</p>
+      <dl class="spec-grid">
+        <div><dt>Timeline</dt><dd>Winter 2017 – 2019</dd></div>
+        <div><dt>Organization</dt><dd>North Inc.</dd></div>
+        <div><dt>Team</dt><dd>Software Prototyping</dd></div>
+        <div><dt>Type</dt><dd>Prototyping, Mobile Engineering, Interaction Design, UI/UX</dd></div>
+        <div><dt>Technologies</dt><dd>C++, Qt, C, Swift, Kotlin, Java, iOS, Android, React</dd></div>
+      </dl>
+    </header>
+
+    <div class="case-hero-media">
+      <img src="../assets/images/frd/north_pty_cover.jpg" alt="Prototyping features for Focals smart glasses">
+    </div>
+
+    <div class="notice">
+      I have worked on a number of prototypes and early concepts for smart-glasses at North. Due to confidentiality, some of the work cannot be published. Below are examples of my work at North that graduated into the final product.
+    </div>
+
+    <article class="prose">
+      <h2>Screenshot Share</h2>
+      <p>This feature allows users to share what they see on Focals with their contacts or on their social media networks. Users can add a personal touch and snap a photo with their smartphone camera as a screenshot background.</p>
+
+      <h3>Motivation</h3>
+      <p>There was no quick and easy way for users to share what they are seeing on their glasses. We assumed that providing a quick and easy way to share screenshots would be valuable for the following reasons:</p>
+      <ul>
+        <li>Allows users to share their excitement about product use cases, which is fun for the user and beneficial for marketing efforts.</li>
+        <li>Allows users to better communicate frustrations over product features that fail to live up to expectations so the product can be improved.</li>
+      </ul>
+
+      <h3>Our Goals</h3>
+      <ul>
+        <li>Allow the user to press a button in the Focals Companion mobile app to take a screenshot.</li>
+        <li>Allow the user to select from multiple background images to make the screenshot more interesting.</li>
+        <li>Make the final composition sharable directly from the mobile app.</li>
+      </ul>
+
+      <h3>Challenges</h3>
+      <ul>
+        <li>Limited ability to overload existing input methods to ensure fast and easy screenshot captures.</li>
+        <li>Creating an appealing screenshot with a background image.</li>
+        <li>Overlaying a screenshot on any background such that the screenshot is clearly legible.</li>
+      </ul>
+
+      <figure>
+        <img src="../assets/images/frd/user_flow_ss.jpg" alt="Screenshot Share user flow">
+      </figure>
+
+      <h3>Initial User Feedback</h3>
+      <p>We conducted multiple demos for selected groups of internal users and gathered their feedback on the first iteration (a low-fidelity prototype) of the feature.</p>
+      <p>All participants preferred the ability to share what they see on Focals as a screenshot. Users mentioned that they would use screenshots to share the moments they experience on Focals. As a result of our findings this feature was graduated from a prototype to a feature in the final product.</p>
+
+      <figure>
+        <img src="../assets/images/frd/screenshot_share.png" alt="Screenshot Share feature in the Focals Companion App">
+        <figcaption>Screenshot Share feature as shipped in the Focals Companion App.</figcaption>
+      </figure>
+
+      <h2>Alexa</h2>
+      <p>I was part of the design and implementation team of the very first integration of Alexa on Focals smart-glasses. My role was to develop the initial interaction and software to connect Focals with Amazon Alexa services.</p>
+
+      <figure>
+        <img src="../assets/images/frd/alexa_pty.png" alt="Initial user flow and screens for Amazon Alexa integration on Focals">
+        <figcaption>User flow and screens of the initial integration of Amazon Alexa on Focals.</figcaption>
+      </figure>
+
+      <p>Focals shipped with Alexa built-in, letting users ask Alexa to play music, hear the news, see the weather, control their smart home, and more.</p>
+
+      <h2>Speech to Text</h2>
+      <p>I designed and implemented the very first version of the Speech to Text feature on Focals smart-glasses. This initial implementation helped us test transcription accuracy and audio capture capabilities on Focals by conducting experiments and user studies. Speech to Text became one of the main user input methods in the final product.</p>
+
+      <figure>
+        <img src="../assets/images/frd/vtt.png" alt="Speech to Text input on Focals when composing a message">
+        <figcaption>Speech to Text used as a method of input on Focals when composing a message.</figcaption>
+      </figure>
+    </article>
+
+    <nav class="case-pager" aria-label="More case studies">
+      <a class="pager-link" href="ontrack.html">
+        <span>Previous</span>
+        <strong>OnTrack</strong>
+      </a>
+      <a class="pager-link" href="magicwand.html">
+        <span>Next</span>
+        <strong>MagicWand</strong>
+      </a>
+    </nav>
+  </main>
+
+  <div class="wrap">
+    <footer class="footer-row">
+      <span>Lahiru Maramba · lahirumaramba.com</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="https://github.com/lahirumaramba" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

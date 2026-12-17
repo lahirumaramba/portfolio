@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>Lahiru Maramba — Hardware, HCI &amp; Software Engineering</title>
-  <meta name="description" content="Personal portfolio of Lahiru Maramba — DIY hardware builds, local-AI companions, smart-glasses prototyping, and HCI research.">
+  <title>Lahiru Maramba - Hardware, HCI &amp; Software Engineering</title>
+  <meta name="description" content="Personal portfolio of Lahiru Maramba: Firebase Admin SDKs, DIY hardware builds, smart-glasses prototyping, and HCI research.">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/images/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/images/favicon.png">
@@ -19,205 +19,301 @@
     <header class="topbar">
       <a class="brand" href="index.html">Lahiru Maramba</a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#diy">DIY hardware</a>
-        <a href="#work">Earlier work</a>
+        <a href="#timeline">Timeline</a>
+        <a href="side-projects.html">Side projects</a>
         <a href="#publications">Publications</a>
-        <a href="#about">About</a>
         <a href="https://github.com/lahirumaramba" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/lahirumaramba" target="_blank" rel="noopener">LinkedIn</a>
       </nav>
     </header>
 
-    <section class="hero" id="diy">
-      <div>
+    <main>
+      <section class="intro-block">
         <h1>Human-computer interaction, built in hardware and code.</h1>
-        <p>Latest open-source DIY builds on Raspberry Pi, E-ink, and local LLMs — followed by earlier smart-glasses prototyping and HCI research.</p>
+        <p>Software engineer and HCI researcher in Canada. Today my work splits into two threads: leading the Firebase Admin SDKs at Google, and building open-source hardware and small AI projects on the side. Earlier I worked on smart glasses at North, flexible displays at Queen's, connected toys at Kreyonic, and interactive surfaces for my undergrad thesis.</p>
+      </section>
 
-        <div class="spotlight-tabs" role="tablist" aria-label="Latest DIY hardware builds">
-          <button class="spotlight-btn" role="tab" aria-selected="true"
-            data-img="https://i.ytimg.com/vi/NfxFY1LUYDo/maxresdefault.jpg"
-            data-alt="Rocky hardware companion built with Raspberry Pi"
-            data-desc="Dual-device Raspberry Pi Zero 2W companion inspired by Project Hail Mary, pairing local LLMs with polyphonic Eridanian musical chord synthesis."
-            data-video="https://youtu.be/NfxFY1LUYDo"
-            data-repo="https://github.com/lahirumaramba/rocky">
-            <strong>Rocky</strong>
-            <span>Pi Zero 2W · LLM</span>
-          </button>
-          <button class="spotlight-btn" role="tab" aria-selected="false"
-            data-img="https://i.ytimg.com/vi/_-2Q8pRQm-8/maxresdefault.jpg"
-            data-alt="Wall-E interactive E-ink picture frame"
-            data-desc="An interactive E-ink picture frame powered by Python for calm, glare-free ambient artwork and everyday visual notes."
-            data-video="https://youtu.be/_-2Q8pRQm-8"
-            data-repo="https://github.com/lahirumaramba/wall-e">
-            <strong>Wall-E</strong>
-            <span>Python · E-Ink</span>
-          </button>
-          <button class="spotlight-btn" role="tab" aria-selected="false"
-            data-img="https://i.ytimg.com/vi/61_UXqVG5D0/maxresdefault.jpg"
-            data-alt="Minimalist AI Weather Poet built with E-ink and Raspberry Pi Pico"
-            data-desc="A minimalist E-ink desk display on Raspberry Pi Pico that turns live local weather into short AI-generated poems."
-            data-video="https://www.youtube.com/watch?v=61_UXqVG5D0"
-            data-repo="https://github.com/lahirumaramba/weather-poet">
-            <strong>AI Weather Poet</strong>
-            <span>Pi Pico · E-Ink</span>
-          </button>
-          <button class="spotlight-btn" role="tab" aria-selected="false"
-            data-img="https://i.ytimg.com/vi/MZLYxt64Hm0/maxresdefault.jpg"
-            data-alt="Unicorn HAT Mini Lab LED matrix prototype"
-            data-desc="Compact RGB LED matrix prototypes and visual feedback sketches exploring glanceable desktop hardware interfaces."
-            data-video="https://www.youtube.com/watch?v=MZLYxt64Hm0"
-            data-repo="https://github.com/lahirumaramba/unicornhatmini-lab">
-            <strong>Unicorn HAT Mini Lab</strong>
-            <span>Python · LED Matrix</span>
-          </button>
+      <section id="timeline" aria-label="Work and side projects timeline">
+        <div class="dual-head" aria-hidden="true">
+          <div>When</div>
+          <div>Work</div>
+          <div>Featured side projects</div>
         </div>
-      </div>
 
-      <div class="stage" aria-live="polite">
-        <div class="stage-media">
-          <img id="stage-img" src="https://i.ytimg.com/vi/NfxFY1LUYDo/maxresdefault.jpg" alt="Rocky hardware companion built with Raspberry Pi">
-        </div>
-        <div class="stage-caption">
-          <p id="stage-desc">Dual-device Raspberry Pi Zero 2W companion inspired by Project Hail Mary, pairing local LLMs with polyphonic Eridanian musical chord synthesis.</p>
-          <div class="stage-links">
-            <a id="stage-video" href="https://youtu.be/NfxFY1LUYDo" target="_blank" rel="noopener">Watch demo</a>
-            <a id="stage-repo" class="muted-link" href="https://github.com/lahirumaramba/rocky" target="_blank" rel="noopener">View repository</a>
+        <div class="dual-row">
+          <div class="dual-year">
+            ~2019–Present
+            <small>Now</small>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="work">
-      <div class="section-head">
-        <h2 class="section-title">Earlier work &amp; case studies</h2>
-        <span class="section-sub">North Inc. &amp; Queen's Human Media Lab, 2016–2019</span>
-      </div>
-      <div class="bento">
-        <a class="card span-7" href="projects/focals-retail-demo.html">
-          <figure><img src="assets/images/frd/cover.jpg" alt="Focals smart glasses retail demo"></figure>
-          <div class="card-body">
-            <span class="card-kicker">North Inc. · Smart Glasses</span>
-            <h3>Focals Smart-Glasses Retail Demo</h3>
-            <p>Live heads-up display mirroring and guided product scenarios built in C++, Qt, and Android for North retail specialists.</p>
-            <span class="card-cta">Read case study</span>
-          </div>
-        </a>
-
-        <a class="card span-5" href="projects/ontrack.html">
-          <figure><img src="assets/images/ot/card.jpg" alt="OnTrack mobile application design"></figure>
-          <div class="card-body">
-            <span class="card-kicker">Mobile UX &amp; IxD</span>
-            <h3>OnTrack</h3>
-            <p>A calm, urgency-aware mobile app helping expats plan ahead for family birthdays and anniversaries across distances.</p>
-            <span class="card-cta">Read case study</span>
-          </div>
-        </a>
-
-        <a class="card span-6" href="projects/prototyping-smart-glasses.html">
-          <figure><img src="assets/images/frd/north_pty_cover.jpg" alt="Prototyping features for Focals smart glasses"></figure>
-          <div class="card-body">
-            <span class="card-kicker">North Inc. · Software Prototyping</span>
-            <h3>Prototyping the Future of Smart Glasses</h3>
-            <p>Early concepts and shipped features for Focals including Amazon Alexa integration, speech-to-text messaging, and screenshot sharing.</p>
-            <span class="card-cta">Read case study</span>
-          </div>
-        </a>
-
-        <a class="card span-6" href="projects/magicwand.html">
-          <figure><img src="assets/images/mw/magic_wand_a.jpg" alt="MagicWand handheld cylindrical interface"></figure>
-          <div class="card-body">
-            <span class="card-kicker">Queen's Human Media Lab · CHI '16</span>
-            <h3>MagicWand</h3>
-            <p>Comparing gestural affordances between cylindrical and flat display form factors using custom flexible-OLED prototypes.</p>
-            <span class="card-cta">Read case study</span>
-          </div>
-        </a>
-
-        <a class="card span-12" href="projects/cadence.html">
-          <figure><img src="assets/images/cd/cadence_hero.png" alt="Cadence embodied rhythm game"></figure>
-          <div class="card-body">
-            <span class="card-kicker">Interaction Design · Hardware</span>
-            <h3>Cadence</h3>
-            <p>Turning the instinct to tap along to music into a two-player embodied controller using piezo sensors, Unity, and Arduino.</p>
-            <span class="card-cta">Read case study</span>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <section class="section" id="publications">
-      <div class="section-head">
-        <h2 class="section-title">Publications</h2>
-        <span class="section-sub">Peer-reviewed papers &amp; theses</span>
-      </div>
-      <div class="pubs">
-        <div class="pub-item">
-          <time>2018</time>
           <div>
-            <strong>MagicScroll: A Rollable Display Device with Flexible Screen Real Estate and Gestural Input</strong>
-            <small>Gomes, A., et al. Proceedings of the 20th International Conference on Human-Computer Interaction with Mobile Devices and Services (MobileHCI '18). ACM.</small>
+            <span class="col-label">Work</span>
+            <article class="entry-card">
+              <div class="entry-pad">
+                <span class="card-kicker">Interfaces for developers</span>
+                <h2>Google · Firebase</h2>
+                <p class="entry-org">Tech Lead, Firebase Admin SDKs</p>
+                <p>After a decade building physical prototypes for end users, I moved a layer to developer platforms. I lead the open-source Firebase Admin SDKs, focusing on clean cross-language APIs, backend security, and keeping mature server-side libraries dependable at scale.</p>
+                <div class="skill-pills" aria-label="Admin SDK languages">
+                  <span>Node.js</span>
+                  <span>Python</span>
+                  <span>Go</span>
+                  <span>Java</span>
+                  <span>.NET</span>
+                  <span>Dart</span>
+                </div>
+                <div class="mini-list">
+                  <div>
+                    <strong><a href="https://medium.com/@lahirumaramba" target="_blank" rel="noopener">Keyless Firebase Admin SDK auth with Workload Identity Federation</a></strong>
+                    Medium · Secure GitHub Actions guide
+                  </div>
+                  <div>
+                    <strong><a href="https://appdevcon.nl/session/backend-blues-protect-your-backend-resources-from-abuse/" target="_blank" rel="noopener">Protecting backend services with Firebase App Check</a></strong>
+                    Appdevcon 2023 talk · <a href="https://medium.com/firebase-developers/protecting-your-own-backend-services-with-firebase-app-check-1daaef229f32" target="_blank" rel="noopener">Firebase Developers post</a>
+                  </div>
+                  <div>
+                    <strong><a href="https://firebase.blog/posts/2020/08/manage-remoteconfig-admin-nodejs-sdk/" target="_blank" rel="noopener">Manage Remote Config templates from the Admin Node.js SDK</a></strong>
+                    The Firebase Blog · Aug 2020
+                  </div>
+                </div>
+                <div class="entry-links">
+                  <a href="https://github.com/firebase" target="_blank" rel="noopener">Firebase on GitHub</a>
+                </div>
+              </div>
+            </article>
           </div>
-        </div>
-        <div class="pub-item">
-          <time>2017</time>
-          <div>
-            <strong>MagicWand: A Comparison of Gestural Affordances Between Cylindrical and Flat Display Form Factors</strong>
-            <small>L. Priyadarshana. MSc Thesis, Queen's University, Kingston, Ontario, Canada.</small>
-          </div>
-        </div>
-        <div class="pub-item">
-          <time>2016</time>
-          <div>
-            <strong>MagicWand: Exploring Physical Affordances with a Handheld Cylindrical Display Object</strong>
-            <small>Lahiru Maramba, Victoria Porter, Juan Pablo Carrascal, Aaron Visser, Roel Vertegaal. CHI EA '16, ACM, 3762–3765.</small>
-          </div>
-        </div>
-        <div class="pub-item">
-          <time>2016</time>
-          <div>
-            <strong>WhammyPhone: Exploring Tangible Audio Manipulation Using Bend Input on a Flexible Smartphone</strong>
-            <small>Antonio Gomes, Lahiru Priyadarshana, Juan Pablo Carrascal, Roel Vertegaal. UIST '16 Adjunct, ACM, 159–161.</small>
-          </div>
-        </div>
-        <div class="pub-item">
-          <time>2011</time>
-          <div>
-            <strong>InteractiveDisplay: A Computer-Vision-Based Solution to Retrofit Existing Flat Displays Into Interactive Surfaces</strong>
-            <small>Lahiru L. Priyadarshana, Kulari De Silva Lokuge. IEEE Symposium on Computers &amp; Informatics (ISCI 2011), Kuala Lumpur.</small>
-          </div>
-        </div>
-        <div class="pub-item">
-          <time>2009</time>
-          <div>
-            <strong>iDisplay: A Computer-Vision Based Solution to Retrofit Existing Flat Displays into Interactive Surfaces</strong>
-            <small>L. Priyadarshana. BSc Thesis, Informatics Institute of Technology, Sri Lanka.</small>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section class="section" id="about">
-      <div class="section-head">
-        <h2 class="section-title">About</h2>
-        <span class="section-sub">Background &amp; interests</span>
-      </div>
-      <div class="about-grid">
-        <div>
-          <p>I am an engineer and designer interested in human-computer interaction, organic user interfaces, hardware prototyping, and developer platforms. I completed my Master's in Human-Computer Interaction at Queen's University, Canada.</p>
-          <p>I co-founded Kreyonic (Communitech HYPERDRIVE Cohort 3), prototyped wearable experiences for Focals smart glasses at North Inc., contributed across Firebase SDKs, and spend my spare time building tactile Raspberry Pi and E-ink hardware projects.</p>
+          <div>
+            <span class="col-label">Featured side projects</span>
+            <div class="side-grid">
+              <a class="side-card" href="https://github.com/lahirumaramba/rocky" target="_blank" rel="noopener">
+                <img src="https://i.ytimg.com/vi/NfxFY1LUYDo/maxresdefault.jpg" alt="Rocky hardware companion on Raspberry Pi">
+                <div class="side-card-body">
+                  <div class="side-card-top"><strong>Rocky</strong><span class="tag">Pi Zero 2W · 2026</span></div>
+                  <p>Dual-Pi companion inspired by Project Hail Mary with local LLMs and Eridanian musical chords.</p>
+                </div>
+              </a>
+              <a class="side-card" href="https://github.com/lahirumaramba/airpods-lab" target="_blank" rel="noopener">
+                <img src="https://raw.githubusercontent.com/lahirumaramba/airpods-lab/main/docs/assets/demo-thumbnail.jpg" alt="AirPods Lab 3D motion controller demo">
+                <div class="side-card-body">
+                  <div class="side-card-top"><strong>AirPods Lab</strong><span class="tag">Swift · Dec 2026</span></div>
+                  <p>Turns everyday AirPods into a 100 Hz 3D motion controller for local macOS web experiments.</p>
+                </div>
+              </a>
+              <a class="side-card" href="https://github.com/lahirumaramba/wall-e" target="_blank" rel="noopener">
+                <img src="https://i.ytimg.com/vi/_-2Q8pRQm-8/maxresdefault.jpg" alt="Wall-E interactive E-ink picture frame">
+                <div class="side-card-body">
+                  <div class="side-card-top"><strong>Wall-E</strong><span class="tag">Python · E-Ink</span></div>
+                  <p>Interactive E-ink picture frame for calm, glare-free ambient artwork and notes.</p>
+                </div>
+              </a>
+              <a class="side-card" href="https://github.com/lahirumaramba/weather-poet" target="_blank" rel="noopener">
+                <img src="https://i.ytimg.com/vi/61_UXqVG5D0/maxresdefault.jpg" alt="AI Weather Poet E-ink desk display">
+                <div class="side-card-body">
+                  <div class="side-card-top"><strong>AI Weather Poet</strong><span class="tag">Pi Pico · E-Ink</span></div>
+                  <p>Minimalist desk display that turns live local weather into short generated poems.</p>
+                </div>
+              </a>
+            </div>
+            <a class="archive-bar" href="side-projects.html">
+              <div>
+                <strong>All side projects</strong>
+                <small>Including Unicorn HAT Mini Lab, ai-lab, flutter_scribble, and earlier builds</small>
+              </div>
+              <span class="go">View all →</span>
+            </a>
+          </div>
         </div>
-        <div class="skill-pills" aria-label="Skills and focus areas">
-          <span>HCI &amp; Interaction Design</span>
-          <span>Hardware Prototyping</span>
-          <span>Raspberry Pi &amp; RP2040</span>
-          <span>Local LLMs &amp; Audio</span>
-          <span>C++ &amp; Qt</span>
-          <span>Swift &amp; Kotlin</span>
-          <span>Python</span>
-          <span>Unity &amp; OpenCV</span>
-          <span>Firebase SDKs</span>
+
+        <div class="dual-row">
+          <div class="dual-year">
+            2017–2019
+            <small>Waterloo</small>
+          </div>
+          <div>
+            <span class="col-label">Work</span>
+            <article class="entry-card">
+              <div class="entry-photos">
+                <img class="img-focus-focals" src="assets/images/frd/north_pty_cover.jpg" alt="Focals smart glasses projected display" loading="lazy">
+                <img class="img-focus-retail" src="assets/images/frd/cover.jpg" alt="Focals retail demo experience" loading="lazy">
+              </div>
+              <div class="entry-pad">
+                <span class="card-kicker">Everyday smart glasses</span>
+                <h2>Thalmic Labs / North Inc.</h2>
+                <p class="entry-org">Software Prototyping · Acquired by Google in 2020</p>
+                <p>Prototyped early concepts for Focals that shipped in the final product, including the first Amazon Alexa integration, speech-to-text messaging, and Screenshot Share. I also built the Retail Demo app mirroring the private lens onto a specialist's phone, which was the turning point where the facilitator became the user.</p>
+                <div class="entry-links">
+                  <a href="projects/prototyping-smart-glasses.html">Focals prototyping</a>
+                  <a href="projects/focals-retail-demo.html">Retail demo</a>
+                  <a class="muted-link" href="https://patents.google.com/patent/US11808941B2/en" target="_blank" rel="noopener">Patent US11808941B2</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div>
+            <span class="col-label">Side projects</span>
+            <a class="card card-narrow" href="projects/ontrack.html">
+              <figure><img src="assets/images/ot/card.jpg" alt="OnTrack mobile application design" loading="lazy"></figure>
+              <div class="card-body">
+                <span class="card-kicker">Mobile UX · 2018</span>
+                <h3>OnTrack</h3>
+                <p>A calm, urgency-aware mobile app concept helping expats plan ahead for family birthdays and anniversaries across distances.</p>
+                <span class="card-cta">Read case study</span>
+              </div>
+            </a>
+          </div>
         </div>
-      </div>
-    </section>
+
+        <div class="dual-row">
+          <div class="dual-year">
+            ~2015–2017
+            <small>Kingston</small>
+          </div>
+          <div>
+            <span class="col-label">Work &amp; research</span>
+            <article class="entry-card">
+              <div class="entry-photos single">
+                <img class="img-focus-wand" src="assets/images/mw/magic_wand_a.jpg" alt="MagicWand cylindrical flexible OLED prototype" loading="lazy">
+              </div>
+              <div class="entry-pad">
+                <span class="card-kicker">Displays beyond flat rectangles</span>
+                <h2>Queen's Human Media Lab</h2>
+                <p class="entry-org">MSc in Human-Computer Interaction · Queen's University</p>
+                <p>Researched organic user interfaces and non-flat display form factors. Built MagicWand by wrapping flexible OLED screens around a 3D-printed cylinder (breaking more than 20 screens in the process), and contributed to WhammyPhone (bend-input audio) and MagicScroll (rollable display).</p>
+                <div class="entry-links">
+                  <a href="projects/magicwand.html">MagicWand case study</a>
+                  <a class="muted-link" href="#publications">See papers</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div>
+            <span class="col-label">Course project</span>
+            <a class="card card-narrow" href="projects/cadence.html">
+              <figure><img class="img-focus-cadence" src="assets/images/cd/cadence_hero.png" alt="Cadence embodied rhythm game" loading="lazy"></figure>
+              <div class="card-body">
+                <span class="card-kicker">Game design · Fall 2016</span>
+                <h3>Cadence</h3>
+                <p>Two-player rhythm game turning thigh-tapping and high-fives into the controller using piezo sensors, Unity, and Arduino.</p>
+                <span class="card-cta">Read case study</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="dual-row">
+          <div class="dual-year">
+            ~2012–2015
+            <small>Sri Lanka → Waterloo</small>
+          </div>
+          <div>
+            <span class="col-label">Work</span>
+            <article class="entry-card">
+              <div class="entry-pad">
+                <span class="card-kicker">Tactile toys and learning blocks</span>
+                <h2>Kreyonic</h2>
+                <p class="entry-org">Co-founder · Communitech HYPERDRIVE Cohort 3</p>
+                <p>Co-founded an interactive technology startup in Sri Lanka building smart plush toys paired with tablet apps and STEAMBlocks, modular programmable electronic blocks for kids. Joined Communitech HYPERDRIVE in August 2013 as its first international startup.</p>
+              </div>
+            </article>
+          </div>
+          <div>
+            <span class="col-label">Side projects</span>
+            <article class="entry-card card-narrow">
+              <div class="entry-pad">
+                <span class="card-kicker">Open source · 2012</span>
+                <h3>ofParticleDesigner</h3>
+                <p>A C++ particle editor built for openFrameworks.</p>
+                <div class="entry-links">
+                  <a href="https://github.com/lahirumaramba/ofParticleDesigner" target="_blank" rel="noopener">View repository</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="dual-row">
+          <div class="dual-year">
+            2009–2011
+            <small>Sri Lanka</small>
+          </div>
+          <div>
+            <span class="col-label">Research</span>
+            <article class="entry-card">
+              <div class="entry-pad">
+                <span class="card-kicker">Interactive flat surfaces</span>
+                <h2>iDisplay</h2>
+                <p class="entry-org">BSc Thesis, IIT Sri Lanka · IEEE ISCI 2011</p>
+                <p>Built a low-cost computer-vision solution to retrofit ordinary flat monitors and off-the-shelf webcams into interactive surfaces, without dedicated infrared hardware.</p>
+                <div class="entry-links">
+                  <a href="#publications">See thesis &amp; IEEE paper</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="empty-slot">
+            <p class="side-note">The same idea shows up 17 years later in AirPods Lab: unlocking a new kind of input from hardware people already own.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section no-top-rule" id="publications">
+        <div class="section-head">
+          <h2 class="section-title">Publications &amp; patent</h2>
+          <span class="section-sub">Peer-reviewed papers, theses, and granted patent</span>
+        </div>
+        <div class="pubs">
+          <div class="pub-item">
+            <time>2023</time>
+            <div>
+              <strong><a href="https://patents.google.com/patent/US11808941B2/en" target="_blank" rel="noopener">US11808941B2: Augmented image generation using virtual content from wearable heads up display</a></strong>
+              <small>Stephen Lake, Samuel Legge, Lee Payne, Lahiru Maramba Kodippilige, Eric A. Patterson. Assigned to Google LLC (filed Dec 2019, priority Nov 2018, granted Nov 2023).</small>
+            </div>
+          </div>
+          <div class="pub-item">
+            <time>2018</time>
+            <div>
+              <strong>MagicScroll: A Rollable Display Device with Flexible Screen Real Estate and Gestural Input</strong>
+              <small>Gomes, A., et al. Proceedings of the 20th International Conference on Human-Computer Interaction with Mobile Devices and Services (MobileHCI '18). ACM.</small>
+            </div>
+          </div>
+          <div class="pub-item">
+            <time>2017</time>
+            <div>
+              <strong>MagicWand: A Comparison of Gestural Affordances Between Cylindrical and Flat Display Form Factors</strong>
+              <small>L. Priyadarshana. MSc Thesis, Queen's University, Kingston, Ontario, Canada.</small>
+            </div>
+          </div>
+          <div class="pub-item">
+            <time>2016</time>
+            <div>
+              <strong>MagicWand: Exploring Physical Affordances with a Handheld Cylindrical Display Object</strong>
+              <small>Lahiru Maramba, Victoria Porter, Juan Pablo Carrascal, Aaron Visser, Roel Vertegaal. CHI EA '16, ACM, 3762–3765.</small>
+            </div>
+          </div>
+          <div class="pub-item">
+            <time>2016</time>
+            <div>
+              <strong>WhammyPhone: Exploring Tangible Audio Manipulation Using Bend Input on a Flexible Smartphone</strong>
+              <small>Antonio Gomes, Lahiru Priyadarshana, Juan Pablo Carrascal, Roel Vertegaal. UIST '16 Adjunct, ACM, 159–161.</small>
+            </div>
+          </div>
+          <div class="pub-item">
+            <time>2011</time>
+            <div>
+              <strong>InteractiveDisplay: A Computer-Vision-Based Solution to Retrofit Existing Flat Displays Into Interactive Surfaces</strong>
+              <small>Lahiru L. Priyadarshana, Kulari De Silva Lokuge. IEEE Symposium on Computers &amp; Informatics (ISCI 2011), Kuala Lumpur.</small>
+            </div>
+          </div>
+          <div class="pub-item">
+            <time>2009</time>
+            <div>
+              <strong>iDisplay: A Computer-Vision Based Solution to Retrofit Existing Flat Displays into Interactive Surfaces</strong>
+              <small>L. Priyadarshana. BSc Thesis, Informatics Institute of Technology, Sri Lanka.</small>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <footer class="footer-row">
       <span>Lahiru Maramba · lahirumaramba.com</span>
@@ -227,25 +323,5 @@
       </div>
     </footer>
   </div>
-
-  <script>
-    const buttons = document.querySelectorAll('.spotlight-btn');
-    const stageImg = document.getElementById('stage-img');
-    const stageDesc = document.getElementById('stage-desc');
-    const stageVideo = document.getElementById('stage-video');
-    const stageRepo = document.getElementById('stage-repo');
-
-    buttons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        buttons.forEach((b) => b.setAttribute('aria-selected', 'false'));
-        btn.setAttribute('aria-selected', 'true');
-        stageImg.src = btn.dataset.img;
-        stageImg.alt = btn.dataset.alt;
-        stageDesc.textContent = btn.dataset.desc;
-        stageVideo.href = btn.dataset.video;
-        stageRepo.href = btn.dataset.repo;
-      });
-    });
-  </script>
 </body>
 </html>

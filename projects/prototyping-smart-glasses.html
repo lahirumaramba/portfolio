@@ -12,6 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>try{if(localStorage.getItem('portfolio-theme')==='eink'){document.documentElement.dataset.theme='eink';}}catch(_){}</script>
   <link rel="stylesheet" href="../assets/css/optics.css">
 </head>
 <body>
@@ -26,6 +27,10 @@
         <a href="https://www.linkedin.com/in/lahirumaramba" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://www.youtube.com/@LahiruMaramba" target="_blank" rel="noopener">YouTube</a>
         <a href="https://x.com/lahiru" target="_blank" rel="noopener">X</a>
+        <button type="button" class="mode-toggle" id="eink-toggle" aria-pressed="false" aria-label="E-Ink display mode">
+          <span class="mode-dots" aria-hidden="true"><i class="dot-ink"></i><i class="dot-paper"></i><i class="dot-red"></i></span>
+          <span>E-Ink</span>
+        </button>
       </nav>
     </header>
   </div>
@@ -136,5 +141,6 @@
       </div>
     </footer>
   </div>
+  <script src="../assets/js/playful.js" defer></script>
 </body>
 </html>

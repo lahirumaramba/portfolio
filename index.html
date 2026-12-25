@@ -12,6 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>try{if(localStorage.getItem('portfolio-theme')==='eink'){document.documentElement.dataset.theme='eink';}}catch(_){}</script>
   <link rel="stylesheet" href="assets/css/optics.css">
 </head>
 <body>
@@ -26,20 +27,33 @@
         <a href="https://www.linkedin.com/in/lahirumaramba" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://www.youtube.com/@LahiruMaramba" target="_blank" rel="noopener">YouTube</a>
         <a href="https://x.com/lahiru" target="_blank" rel="noopener">X</a>
+        <button type="button" class="mode-toggle" id="eink-toggle" aria-pressed="false" aria-label="E-Ink display mode">
+          <span class="mode-dots" aria-hidden="true"><i class="dot-ink"></i><i class="dot-paper"></i><i class="dot-red"></i></span>
+          <span>E-Ink</span>
+        </button>
       </nav>
     </header>
 
     <main>
       <section class="intro-block">
         <h1>Human-computer interaction, built in hardware and code.</h1>
-        <p>Software engineer and HCI researcher in Canada. Today my work splits into two threads: leading the Firebase Admin SDKs at Google, and building open-source hardware and small AI projects on the side. Earlier I worked on smart glasses at North, flexible displays at Queen's, connected toys at Kreyonic, and interactive surfaces for my undergrad thesis.</p>
+        <p>Software engineer and HCI researcher in Canada. Today my work splits into two threads: leading the Firebase Admin SDKs at Google, and building open-source hardware and small AI projects on the side. Earlier I worked on <button type="button" class="intro-toy toy-glasses">smart glasses<span class="toy-hud-tag" aria-hidden="true">FOCALS · 15° FOV</span></button> at North, <button type="button" class="intro-toy toy-flex">flexible displays</button> at Queen's, connected toys at Kreyonic, and interactive surfaces for my undergrad thesis. Away from screens, I dance and compete in <button type="button" class="intro-toy toy-wcs" aria-label="West Coast Swing"><span class="wcs-word" aria-hidden="true">West</span> <span class="wcs-word" aria-hidden="true">Coast</span> <span class="wcs-word" aria-hidden="true">Swing</span><span class="toy-wcs-count" aria-hidden="true">1 · 2 · 3&amp;4 · 5&amp;6</span></button>.</p>
       </section>
 
       <section id="timeline" aria-label="Work and side projects timeline">
-        <div class="dual-head" aria-hidden="true">
-          <div>When</div>
-          <div>Work</div>
-          <div>Featured side projects</div>
+        <div class="dual-head">
+          <div class="dual-head-label" aria-hidden="true">When</div>
+          <div class="dual-head-label" aria-hidden="true">Work</div>
+          <div class="dual-head-right">
+            <span class="dual-head-label" aria-hidden="true">Featured side projects</span>
+            <div class="tempo-widget">
+              <button type="button" class="tempo-btn" id="tempo-btn" aria-description="Tap repeatedly to set a subtle timeline beat pulse">
+                <span class="tempo-dot" aria-hidden="true"></span>
+                <span id="tempo-label">Tap beat</span>
+              </button>
+              <button type="button" class="tempo-stop" id="tempo-stop" aria-label="Stop tempo pulse" hidden>×</button>
+            </div>
+          </div>
         </div>
 
         <div class="dual-row">
@@ -97,6 +111,13 @@
                   <div class="side-card-links">
                     <a href="https://youtu.be/NfxFY1LUYDo" target="_blank" rel="noopener">Watch demo</a>
                     <a class="muted-link" href="https://github.com/lahirumaramba/rocky" target="_blank" rel="noopener">GitHub</a>
+                    <span class="rocky-chord-wrap">
+                      <button type="button" class="rocky-chord-btn" data-rocky-chord>
+                        <span class="chord-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <span>Hear Rocky</span>
+                      </button>
+                      <span class="rocky-phrase" aria-hidden="true"></span>
+                    </span>
                   </div>
                 </div>
               </article>
@@ -351,5 +372,6 @@
       </div>
     </footer>
   </div>
+  <script src="assets/js/playful.js" defer></script>
 </body>
 </html>
